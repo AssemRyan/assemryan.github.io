@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HVAC Design of an Apartment – Heating &amp; Cooling Loads – Assem Ryan</title>
+<meta name="description" content="AutoCAD HVAC project: cooling and heating load calculation, duct sizing and A1 shop drawing for an apartment in El Mahalla El Kubra. Heizlast, Kühllast, Kanalberechnung, TGA.">
+<meta name="keywords" content="TGA, Heizlast, Kühllast, Lüftungsplanung, Klimatisierung, Kanalberechnung, AutoCAD, Werkstattzeichnung, HVAC, MEP, Maschinenbau">
+<meta property="og:title" content="HVAC design of an apartment – Assem Ryan">
+<meta property="og:image" content="https://assemryan.github.io/projects/hvac-apartment/figures/cover.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f4c81'/><text x='32' y='42' font-size='28' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>AR</text></svg>">
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--ink:#0f172a;--muted:#5b6578;--line:#e3e8ef;--brand:#0f4c81;--brand2:#1d7ac8;--chip:#eaf2fb;--shadow:0 6px 24px rgba(15,23,42,.07);--accent:#ff7a1a;--grid:rgba(15,76,129,.05)}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#121a2b;--ink:#e6ebf3;--muted:#9aa6ba;--line:#22304a;--brand:#6fb3ff;--brand2:#8cc4ff;--chip:#17263f;--shadow:none;--grid:rgba(111,179,255,.06)}}
+body.dark{--bg:#0b1220;--card:#121a2b;--ink:#e6ebf3;--muted:#9aa6ba;--line:#22304a;--brand:#6fb3ff;--brand2:#8cc4ff;--chip:#17263f;--shadow:none;--grid:rgba(111,179,255,.06)}
+body.light{--bg:#f6f8fb;--card:#fff;--ink:#0f172a;--muted:#5b6578;--line:#e3e8ef;--brand:#0f4c81;--brand2:#1d7ac8;--chip:#eaf2fb;--shadow:0 6px 24px rgba(15,23,42,.07);--grid:rgba(15,76,129,.05)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;overflow-x:hidden;overflow-wrap:anywhere;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:44px 44px;background-attachment:fixed}
+a{color:var(--brand)}img{max-width:100%;display:block}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:14px;height:60px}
+nav .logo{font-weight:800;color:var(--ink);text-decoration:none;margin-right:auto}
+nav a.l{color:var(--muted);text-decoration:none;font-size:.95rem}nav a.l:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:none;color:var(--muted);padding:4px 10px;font-weight:700;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--brand);color:#fff}
+.theme{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;width:34px;height:34px;cursor:pointer;font-size:1rem}
+body.de .en,body:not(.de) .de{display:none!important}
+.kicker{color:var(--brand2);font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:.85rem;margin-top:36px}
+h1{font-size:clamp(1.9rem,4.6vw,2.8rem);line-height:1.15;margin:.25em 0 .3em}
+.lead{font-size:1.08rem;color:var(--muted);max-width:62ch;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.chip{background:var(--chip);color:var(--ink);border-radius:999px;padding:5px 12px;font-size:.88rem}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:26px 0 8px}
+@media(max-width:820px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.fact b{display:block;font-size:1.05rem}.fact span{color:var(--muted);font-size:.88rem}
+section{padding:30px 0 6px}
+h2{font-size:1.45rem;margin:0 0 10px}
+h2:before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--accent);margin-right:10px;vertical-align:middle}
+p,li{color:var(--muted)}ul{padding-left:20px;margin:6px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}@media(max-width:720px){.two{grid-template-columns:minmax(0,1fr)}}
+.box h3{margin:0 0 6px;font-size:1.05rem;color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--ink);width:34%}td{color:var(--muted)}
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.steps li{counter-increment:s;position:relative;padding:12px 14px 12px 52px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.steps li:before{content:counter(s);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+.steps b{color:var(--ink)}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+@media(max-width:820px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.gal{grid-template-columns:minmax(0,1fr)}}
+.gal figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.gal img{width:100%;height:220px;object-fit:cover}
+.gal.small img{height:180px;object-fit:contain;background:#222}
+.gal figcaption{font-size:.82rem;color:#5b6578;padding:6px 10px;background:#fafbfd;flex:1}
+.note{background:var(--chip);border-radius:10px;padding:10px 14px;font-size:.9rem;margin-top:12px;color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tag{font-size:.82rem;background:var(--chip);border-radius:6px;padding:3px 9px}
+.back{display:inline-flex;gap:6px;align-items:center;font-weight:700;text-decoration:none;margin:34px 0 0}
+footer{color:var(--muted);font-size:.85rem;padding:30px 0 40px;text-align:center}
+.gal.shots img{height:auto;aspect-ratio:auto;object-fit:contain;background:#fff}
+.gal.shots.two-up{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:620px){.gal.shots.two-up{grid-template-columns:minmax(0,1fr)}}
+.wide{margin:12px 0 0;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.wide img{width:100%;height:auto}
+.wide figcaption{font-size:.82rem;color:#5b6578;padding:6px 10px;background:#fafbfd}
+.formula{font-family:ui-monospace,Consolas,"Courier New",monospace;font-size:.88rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--ink);overflow-x:auto;white-space:pre;line-height:1.55}
+video{width:100%;border-radius:10px;border:1px solid var(--line);background:#000;margin-top:12px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="../../index.html">Assem Ryan</a>
+  <a class="l" href="../../index.html#projects"><span class="en">← All projects</span><span class="de">← Alle Projekte</span></a>
+  <div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">EN</button><button data-l="de" aria-pressed="false">DE</button></div>
+</nav></div></header>
+
+<main class="wrap">
+<div class="kicker"><span class="en">Personal project · AutoCAD · HVAC / building services</span><span class="de">Eigenes Projekt · AutoCAD · HVAC / Gebäudetechnik</span></div>
+<h1><span class="en">Heating &amp; cooling load calculation and duct layout</span><span class="de">Heiz- und Kühllastberechnung mit Kanalplanung</span></h1>
+<p class="lead"><span class="en">HVAC design of my own apartment (5th floor, El Mahalla El Kubra, Egypt): drawn in AutoCAD, loads calculated room by room, ducts sized and everything put on an A1 shop drawing with schedules and title block.</span><span class="de">HVAC-Planung meiner eigenen Wohnung (5. Stock, El Mahalla El Kubra, Ägypten): in AutoCAD gezeichnet, Lasten raumweise berechnet, Kanäle dimensioniert und alles auf einer A1-Werkstattzeichnung mit Tabellen und Schriftfeld dargestellt.</span></p>
+<div class="chips"><span class="chip">AutoCAD 2027</span><span class="chip"><span class="en">Cooling load</span><span class="de">Kühllast</span></span><span class="chip"><span class="en">Heating load</span><span class="de">Heizlast</span></span><span class="chip"><span class="en">Duct sizing</span><span class="de">Kanalberechnung</span></span><span class="chip"><span class="en">Shop drawing</span><span class="de">Werkstattzeichnung</span></span></div>
+
+<div class="facts">
+  <div class="fact"><b>6.2 kW</b><span><span class="en">cooling load at the coil (2 TR unit)</span><span class="de">Kühllast am Kühler (Gerät 2 TR)</span></span></div>
+  <div class="fact"><b>2.6 kW</b><span><span class="en">heating load, same ducts in heat-pump mode</span><span class="de">Heizlast, gleiche Kanäle im Wärmepumpenbetrieb</span></span></div>
+  <div class="fact"><b>390 L/s</b><span><span class="en">supply air, 7 diffusers</span><span class="de">Zuluft, 7 Auslässe</span></span></div>
+  <div class="fact"><b>350×250 → 150×250</b><span><span class="en">duct sizes in mm, 1.0 Pa/m</span><span class="de">Kanalgrößen in mm, 1,0 Pa/m</span></span></div>
+</div>
+
+<figure class="wide"><img src="figures/sheet_preview.png" alt="A1 HVAC shop drawing M-01 with plan, schedules and title block"><figcaption><span class="en">Sheet M-01 (A1): plan 1:30 with ducts, diffusers, return, fresh air, condensate and refrigerant route, schedules, notes, legend and title block</span><span class="de">Blatt M-01 (A1): Grundriss 1:30 mit Kanälen, Auslässen, Rückluft, Außenluft, Kondensat und Kältemittelleitung, Tabellen, Hinweise, Legende und Schriftfeld</span></figcaption></figure>
+
+<section>
+  <h2><span class="en">Background</span><span class="de">Hintergrund</span></h2>
+  <p><span class="en">In December 2020 and January 2021 I attended MEP courses at EgyCet in Mansoura (course only, no exam, no certificate). This project is my own first complete attempt to apply that knowledge: on my own apartment.</span><span class="de">Im Dezember 2020 und Januar 2021 habe ich MEP-Kurse bei EgyCet in Mansoura besucht (nur Kurs, keine Prüfung, kein Zertifikat). Dieses Projekt ist mein erster vollständiger eigener Versuch, das Wissen anzuwenden: an meiner eigenen Wohnung.</span></p>
+</section>
+
+<section>
+  <h2><span class="en">The flat</span><span class="de">Die Wohnung</span></h2>
+  <ul>
+    <li><span class="en">5th floor of a 14-storey building, 70 m² net / 90 m² gross; top of the plan faces south-east</span><span class="de">5. Stock eines 14-geschossigen Gebäudes, 70 m² netto / 90 m² brutto; Planoberseite nach Südost</span></li>
+    <li><span class="en">Living room with open kitchen, bedroom, main hall, bathroom, storage, corridor, balcony</span><span class="de">Wohnzimmer mit offener Küche, Schlafzimmer, Hauptsalon, Bad, Abstellraum, Flur, Balkon</span></li>
+    <li><span class="en">Ceiling height 3.0 m, ducts in a false ceiling (250 mm)</span><span class="de">Raumhöhe 3,0 m, Kanäle in der Abhangdecke (250 mm)</span></li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="en">Method</span><span class="de">Vorgehen</span></h2>
+  <ol>
+    <li><span class="en">Floor plan with room areas, doors, windows and dimensions in AutoCAD.</span><span class="de">Grundriss mit Raumflächen, Türen, Fenstern und Bemaßung in AutoCAD.</span></li>
+    <li><span class="en"><b>Cooling load</b> per room: walls, glazing with sun and neighbour shading, people, lights, equipment, fresh air.</span><span class="de"><b>Kühllast</b> je Raum: Wände, Verglasung mit Sonne und Verschattung durch Nachbargebäude, Personen, Beleuchtung, Geräte, Außenluft.</span></li>
+    <li><span class="en"><b>Heating load</b> for winter (5 °C outside, 21 °C inside).</span><span class="de"><b>Heizlast</b> für den Winter (5 °C außen, 21 °C innen).</span></li>
+    <li><span class="en">Supply air per room (10 K supply temperature difference).</span><span class="de">Zuluftmenge je Raum (10 K Zulufttemperaturdifferenz).</span></li>
+    <li><span class="en">Ducts sized with the equal-friction method (1.0 Pa/m) and air speeds checked.</span><span class="de">Kanäle nach dem Verfahren gleichen Druckverlusts (1,0 Pa/m) dimensioniert, Luftgeschwindigkeiten geprüft.</span></li>
+    <li><span class="en">Layout of supply ducts, diffusers, return grille, fresh air, condensate drain and refrigerant route; drawn as A1 shop drawing.</span><span class="de">Anordnung von Zuluftkanälen, Auslässen, Rückluftgitter, Außenluft, Kondensatableitung und Kältemittelleitung; als A1-Werkstattzeichnung dargestellt.</span></li>
+  </ol>
+</section>
+
+<section>
+  <h2><span class="en">Results</span><span class="de">Ergebnisse</span></h2>
+  <figure class="wide"><img src="figures/schedules.png" alt="Schedules: cooling load, heating load, duct schedule, air terminals, equipment"><figcaption><span class="en">Schedules: cooling and heating loads, ducts, air terminals and equipment</span><span class="de">Tabellen: Kühl- und Heizlast, Kanäle, Luftauslässe und Geräte</span></figcaption></figure>
+  <figure class="wide"><img src="figures/plan_closeup.png" alt="Plan close-up with ducts and diffusers"><figcaption><span class="en">Plan close-up: supply ducts (green), diffusers, return grille, fresh air, condensate and refrigerant route</span><span class="de">Plan-Ausschnitt: Zuluftkanäle (grün), Auslässe, Rückluftgitter, Außenluft, Kondensat und Kältemittelleitung</span></figcaption></figure>
+</section>
+
+<section>
+  <h2><span class="en">Assumptions and limits</span><span class="de">Annahmen und Grenzen</span></h2>
+  <div class="box"><ul style="margin:0">
+    <li><span class="en"><b>Simplified hand-method calculation</b> with approximate solar, wall and glass values. It is <b>not</b> a calculation according to DIN EN 12831 (Heizlast) or VDI 2078 / VDI 6007 (Kühllast) and not an hourly simulation.</span><span class="de"><b>Vereinfachte Handrechnung</b> mit angenäherten Werten für Sonne, Wände und Glas. Es ist <b>keine</b> Berechnung nach DIN EN 12831 (Heizlast) oder VDI 2078 / VDI 6007 (Kühllast) und keine Stundensimulation.</span></li>
+    <li><span class="en">Outdoor design temperatures (38 °C summer, 5 °C winter) are my assumptions.</span><span class="de">Die Auslegungstemperaturen außen (38 °C Sommer, 5 °C Winter) sind meine Annahmen.</span></li>
+    <li><span class="en">Condenser position and refrigerant, fresh-air and condensate routes are layout proposals.</span><span class="de">Position des Außengeräts sowie Kältemittel-, Außenluft- und Kondensatführung sind Planungsvorschläge.</span></li>
+    <li><span class="en">Preliminary, not for construction.</span><span class="de">Vorläufig, nicht für die Ausführung.</span></li>
+  </ul></div>
+  <p><span class="en"><b>Next steps:</b> check the loads in HAP, compare the duct sizes in a sizing tool, and model the flat in Revit.</span><span class="de"><b>Nächste Schritte:</b> Lasten in HAP prüfen, Kanalgrößen mit einem Auslegungstool vergleichen und die Wohnung in Revit modellieren.</span></p>
+</section>
+
+<section>
+  <h2><span class="en">Downloads</span><span class="de">Downloads</span></h2>
+  <ul>
+    <li><a href="files/HVAC_shop_drawing_M-01.pdf"><span class="en">Shop drawing M-01 (PDF, A1, zoomable)</span><span class="de">Werkstattzeichnung M-01 (PDF, A1, zoombar)</span></a></li>
+    <li><a href="files/HVAC_schedules.pdf"><span class="en">Schedules (PDF)</span><span class="de">Tabellen (PDF)</span></a></li>
+    <li><a href="files/HVAC_shop_drawing_M-01.dwg"><span class="en">AutoCAD drawing (DWG)</span><span class="de">AutoCAD-Zeichnung (DWG)</span></a> · <a href="files/HVAC_shop_drawing_M-01.dxf">DXF</a></li>
+    <li><a href="files/calculations/"><span class="en">Calculation files (CSV and scripts)</span><span class="de">Berechnungsdateien (CSV und Skripte)</span></a></li>
+  </ul>
+</section>
+
+<section>
+  <p class="note"><span class="en">Keywords: TGA, Heizlast, Kühllast, Lüftungsplanung, Klimatisierung, Kanalberechnung, Ausführungsplanung, Werkstattzeichnung, AutoCAD, Gebäudetechnik.</span><span class="de">Stichwörter: TGA, Heizlast, Kühllast, Lüftungsplanung, Klimatisierung, Kanalberechnung, Ausführungsplanung, Werkstattzeichnung, AutoCAD, Gebäudetechnik.</span></p>
+  <a class="back" href="../../index.html#projects"><span class="en">← Back to all projects</span><span class="de">← Zurück zu allen Projekten</span></a>
+</section>
+</main>
+<footer>© 2026 Assem Ryan · Duisburg · <a href="../../index.html#privacy"><span class="en">Privacy</span><span class="de">Datenschutz</span></a></footer>
+<script>
+(function(){
+var b=document.body,btns=document.querySelectorAll('.lang button');
+function set(l){b.classList.toggle('de',l==='de');document.documentElement.lang=l;btns.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.l===l)});try{localStorage.setItem('lang',l)}catch(e){}}
+var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+set(saved||((navigator.language||'').slice(0,2)==='de'?'de':'en'));
+btns.forEach(function(x){x.onclick=function(){set(x.dataset.l)}});
+var lang=document.querySelector('.lang'),tb=document.createElement('button');tb.className='theme';tb.setAttribute('aria-label','Toggle theme');tb.textContent='◐';lang.parentNode.insertBefore(tb,lang);
+try{var t=localStorage.getItem('theme');if(t)b.classList.add(t)}catch(e){}
+tb.onclick=function(){var dark=b.classList.contains('dark')||(!b.classList.contains('light')&&matchMedia('(prefers-color-scheme:dark)').matches);b.classList.remove('dark','light');var n=dark?'light':'dark';b.classList.add(n);try{localStorage.setItem('theme',n)}catch(e){}};
+})();
+</script>
+</body>
+</html>

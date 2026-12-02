@@ -1,0 +1,12 @@
+COOLING LOAD - PRELIMINARY HAND CALCULATION
+Location: El Mahalla El Kubra, Egypt (about 30.974N, 31.165E, ~10 m)
+Design: outdoor 38C DB / humidity ratio 15.2 g/kg; indoor 24C / 9.3 g/kg (50% RH). VERIFY against ASHRAE / Egyptian Code climate data.
+Building: apartment on an intermediate floor (no roof, no floor gain), ceiling height 3 m. Plan top = SOUTHEAST (confirmed by user): top wall faces SE, right wall SW, left wall NE, bottom NW.
+Walls U=1.4 W/m2K (200 mm hollow brick, plastered); glass single clear U=5.6, SC=0.55 (curtains), CLF 0.85.
+CLTD walls SE/NE/SW = 14/12/20 K; glass CLTD 8 K; SHGF SE/NE/SW = 400/330/480 W/m2. Approximate values, not table look-ups.
+Internal: lights 8 W/m2; people 70 W sensible + 45 W latent each; TV/appliances per room.
+Shading: neighbouring taller buildings, reported shade on the balcony; solar on glass x0.6 (estimate, not measured). Floor 5 of 14: no roof or floor gain.
+Shading: neighbouring taller buildings, reported shade on the balcony; solar on glass x0.6 (estimate, not measured). Floor 5 of 14: no roof or floor gain.
+Window sizes: living SE 1.9x1.5; bedroom SE 2x(0.8x1.5) + balcony door 0.8x2.1; none elsewhere (from the chosen sketch).
+Outdoor air + infiltration 25 L/s at the coil. Safety factor 1.1. Supply air delta-T 10 K.
+Not done: hourly peak search, real solar tables, wall/roof time lag, duct gains. Replace with HAP (or a table-based method) before final selection.
