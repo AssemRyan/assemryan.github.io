@@ -1,0 +1,9 @@
+room;area_m2;envelope_W;glass_W;people_W;lights_W;equip_W;sensible_W(+10%);latent_W;supply_L/s
+living;15.2;370;447;210;122;150;1429;149;118
+kitchen;7.3;96;0;70;58;500;797;270;66
+bedroom;14;450;644;140;112;100;1590;99;132
+hall;19.5;416;0;140;156;100;893;99;74
+
+SUM rooms;;;;;;;4708;616;390
+Outdoor air 25 L/s;;;;;;;420;444;
+COIL TOTAL W;6188;kW;6.19;TR;1.76

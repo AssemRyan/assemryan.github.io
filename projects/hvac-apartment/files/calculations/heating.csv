@@ -1,0 +1,10 @@
+room;envelope_W;glass_W;total_W(+10%)
+living;460;255;787
+kitchen;128;0;140
+bedroom;412;367;857
+hall;333;0;366
+
+Outdoor air 25 L/s;;;483
+TOTAL HEATING;;;2634
+Supply air at 390 L/s needs only +5.6 K (supply temp about 27 C)
+Assumptions: outdoor 5 C, indoor 21 C, U wall 1.4, U glass 5.6, no solar gain, intermediate floor (no roof/floor loss), safety 10%.
