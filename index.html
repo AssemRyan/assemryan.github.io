@@ -10,7 +10,7 @@
 <meta property="og:title" content="Assem Ryan – Mechanical Engineer">
 <meta property="og:description" content="CAD, CAM/CNC, test-bench automation and simulation projects.">
 <meta property="og:image" content="https://assemryan.github.io/Profile.jpeg">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f4c81'/><text x='32' y='42' font-size='28' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>AR</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%239c4a1a'/><text x='32' y='42' font-size='28' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>AR</text></svg>">
 <style>
 :root{--bg:#f6f8fb;--card:#fff;--ink:#0f172a;--muted:#5b6578;--line:#e3e8ef;--brand:#0f4c81;--brand2:#1d7ac8;--chip:#eaf2fb;--shadow:0 6px 24px rgba(15,23,42,.07)}
 @media (prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#121a2b;--ink:#e6ebf3;--muted:#9aa6ba;--line:#22304a;--brand:#6fb3ff;--brand2:#8cc4ff;--chip:#17263f;--shadow:none}}
@@ -128,6 +128,41 @@ h1 .u{background:linear-gradient(transparent 62%,color-mix(in srgb,var(--accent)
 #cb p{margin:0 0 10px}#cb .b{display:flex;gap:8px;justify-content:flex-end}#cb button{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer}#cb button.ok{background:var(--brand);border-color:var(--brand);color:#fff}
 #privacy{max-width:900px;margin:0 auto;padding:0 16px 24px;font-size:.8rem;color:var(--muted)}
 #season{background:linear-gradient(90deg,#0f4c81,#1d7ac8);color:#fff;text-align:center;font-size:.92rem;padding:8px 40px;position:relative}#season button{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;font-size:1.1rem;cursor:pointer}
+/* human layer */
+:root{--bg:#faf7f2;--card:#fffdfa;--ink:#201c18;--muted:#6a6157;--line:#e6dfd4;--brand:#9c4a1a;--brand2:#b5622c;--chip:#f1e9dd;--shadow:none;--accent:#9c4a1a;--grid:transparent}
+@media (prefers-color-scheme:dark){:root{--bg:#171410;--card:#1f1b16;--ink:#ece6dc;--muted:#a79d90;--line:#332d25;--brand:#e0a070;--brand2:#e8b088;--chip:#2a241d;--accent:#e0a070}}
+body.light{--bg:#faf7f2;--card:#fffdfa;--ink:#201c18;--muted:#6a6157;--line:#e6dfd4;--brand:#9c4a1a;--brand2:#b5622c;--chip:#f1e9dd;--shadow:none;--accent:#9c4a1a;--grid:transparent}
+body.dark{--bg:#171410;--card:#1f1b16;--ink:#ece6dc;--muted:#a79d90;--line:#332d25;--brand:#e0a070;--brand2:#e8b088;--chip:#2a241d;--shadow:none;--accent:#e0a070;--grid:transparent}
+body{background-image:none!important}
+h1,h2,h3,.card h3,.dh h3,.job h3,.sk h3{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;font-weight:600}
+h1{font-size:clamp(2rem,4.6vw,2.9rem);letter-spacing:-.01em}
+.gears,.type,#prog,#season{display:none!important}
+nav a.l.on{box-shadow:none;color:var(--ink);text-decoration:underline;text-underline-offset:7px}
+.kicker{text-transform:none;letter-spacing:0;font-weight:500;color:var(--muted);font-size:1rem}
+.lead{max-width:56ch;line-height:1.65}
+.about-p{max-width:62ch;color:var(--muted);margin:0}
+.chips{gap:4px 0;margin:14px 0}.chip{background:none;border-radius:0;padding:0;color:var(--muted);font-size:.95rem}.chip+.chip::before{content:"\00b7";margin:0 12px}
+.btn{border-radius:6px;font-weight:600}
+.photo{border-radius:6px;box-shadow:none}
+.fact{background:none;border:0;border-left:2px solid var(--line);border-radius:0;padding:2px 14px}
+.sk{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0 6px}
+.feat{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 20px}
+.feat::before{content:"Start here:";color:var(--muted)}
+.feat a{border:0;background:none;box-shadow:none;padding:0;border-radius:0;display:inline;text-decoration:underline;text-underline-offset:4px;transform:none!important}
+.feat img,.feat small,.feat .go{display:none}.feat b{display:inline;font-size:1rem;font-weight:600}
+.card{background:none;border:0;border-radius:0;box-shadow:none;overflow:visible}
+.card .img{border:1px solid var(--line);border-radius:4px}
+.card .body{padding:12px 0 6px}
+.card:hover h3{text-decoration:underline;text-underline-offset:4px}
+.card .pp{display:none}
+.tags{gap:0}.tag{background:none;border-radius:0;padding:0;color:var(--muted)}.tag+.tag::before{content:"\00b7";margin:0 .55em}
+.grid>.card:first-child{grid-column:span 2}.grid>.card:first-child .img{aspect-ratio:2/1}
+@media(max-width:960px){.grid>.card:first-child{grid-column:auto}}
+.contact{background:none;color:var(--ink);border:0;border-top:1px solid var(--line);border-radius:0;text-align:left;padding:28px 0}
+.contact h2{color:var(--ink)}.contact p{opacity:1;max-width:60ch}.contact .btn{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.contact .btns{justify-content:flex-start!important}
+dialog{border-radius:8px}
+a.pbtn{border-radius:6px}
 </style>
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
@@ -150,20 +185,14 @@ gtag('js',new Date());gtag('config','G-WM2GZEQRBH',{anonymize_ip:true});
 
 <main id="top" class="wrap">
 <div class="hero">
-  <div class="gears" aria-hidden="true"><svg viewBox="0 0 360 360" fill="none" stroke="currentColor" stroke-width="3">
-    <g class="g1"><circle cx="150" cy="150" r="70" stroke-dasharray="14 8"/><circle cx="150" cy="150" r="52"/><circle cx="150" cy="150" r="12"/></g>
-    <g class="g2"><circle cx="262" cy="96" r="42" stroke-dasharray="11 7"/><circle cx="262" cy="96" r="28"/><circle cx="262" cy="96" r="8"/></g>
-    <g class="g3"><circle cx="236" cy="232" r="56" stroke-dasharray="12 8"/><circle cx="236" cy="232" r="40"/><circle cx="236" cy="232" r="10"/></g>
-  </svg></div>
   <div>
-    <div class="kicker"><span class="en">Mechanical Engineer · Master's student</span><span class="de">Maschinenbauingenieur · Masterstudent</span></div>
+    <div class="kicker"><span class="en">Mechanical engineer, master's student</span><span class="de">Maschinenbauingenieur, Masterstudent</span></div>
     <h1>Assem Ryan</h1>
-    <p class="lead"><span class="en">I design, manufacture and automate: SolidWorks CAD, SolidCAM/CNC machining, NI LabVIEW test benches and MATLAB/Simulink models. Three years of industry experience in maintenance and CNC manufacturing.</span><span class="de">Ich konstruiere, fertige und automatisiere: SolidWorks-CAD, SolidCAM/CNC-Fertigung, NI-LabVIEW-Prüfstände und MATLAB/Simulink-Modelle. Drei Jahre Industrieerfahrung in Instandhaltung und CNC-Fertigung.</span></p>
+    <p class="lead"><span class="en">I am a mechanical engineer from Egypt, doing my master's at FH Dortmund and living in Duisburg. Before that I worked three years in factories and workshops back home: keeping wire-drawing machines running, programming and operating CNC lathes. These days I mostly build and test things, like a LabVIEW test bench, a 3D printer that also engraves, or FEM models of brackets.</span><span class="de">Ich bin Maschinenbauingenieur aus Ägypten, mache gerade meinen Master an der FH Dortmund und wohne in Duisburg. Davor habe ich drei Jahre in Fabriken und Werkstätten in Ägypten gearbeitet: Drahtziehmaschinen am Laufen gehalten, CNC-Drehmaschinen programmiert und bedient. Heute baue und teste ich vor allem Dinge, zum Beispiel einen LabVIEW-Prüfstand, einen 3D-Drucker mit Lasergravur oder FEM-Modelle von Winkeln.</span></p>
     <div class="chips">
-      <span class="chip"><span class="en">Working student: available now (≤ 20 h/week)</span><span class="de">Werkstudent: ab sofort (≤ 20 Std./Woche)</span></span>
-      <span class="chip"><span class="en">Full-time: available now</span><span class="de">Vollzeit: ab sofort</span></span>
-      <span class="chip">Duisburg · NRW</span>
-      <span class="chip"><span class="en">German C1 · English C1</span><span class="de">Deutsch C1 · Englisch C1</span></span>
+      <span class="chip"><span class="en">Available now: working student (up to 20 h/week) or full-time</span><span class="de">Ab sofort: Werkstudent (bis 20 Std./Woche) oder Vollzeit</span></span>
+      <span class="chip">Duisburg, NRW</span>
+      <span class="chip"><span class="en">German C1, English C1</span><span class="de">Deutsch C1, Englisch C1</span></span>
     </div>
     <div class="btns">
       <a class="btn p" href="#projects"><span class="en">View projects</span><span class="de">Projekte ansehen</span></a>
@@ -175,17 +204,11 @@ gtag('js',new Date());gtag('config','G-WM2GZEQRBH',{anonymize_ip:true});
 </div>
 
 <section id="about" style="padding-top:8px">
-  <div class="facts">
-    <div class="fact"><b><span class="en">Master's Mechanical Eng.</span><span class="de">Master Maschinenbau</span></b><span><span class="en">FH Dortmund · Product Development &amp; Simulation</span><span class="de">FH Dortmund · Produktentwicklung &amp; Simulation</span></span></div>
-    <div class="fact"><b>~3 <span class="en">years industry</span><span class="de">Jahre Industrie</span></b><span><span class="en">Preventive maintenance &amp; CNC manufacturing</span><span class="de">Präventive Instandhaltung &amp; CNC-Fertigung</span></span></div>
-    <div class="fact"><b>−15 % <span class="en">downtime</span><span class="de">Stillstand</span></b><span><span class="en">Unplanned machine downtime, 20 production machines</span><span class="de">Ungeplante Ausfallzeiten an 20 Produktionsmaschinen</span></span></div>
-    <div class="fact"><b>3rd <span class="en">place</span><span class="de">Platz</span></b><span>MittelstandsMAKERTHON NRW 2026</span></div>
-  </div>
+  <p class="about-p"><span class="en">At the nail factory I looked after 20 wire-drawing machines and nail presses and planned their maintenance. With some technical changes we cut unplanned downtime by about 15 %. In my master's project Nuevo 35 I am responsible for the LabVIEW software of a motor test bench. In February 2026 our team took third place at the MittelstandsMAKERTHON NRW with a quick-change gripper concept for surgical robots.</span><span class="de">In der Nagelfabrik habe ich 20 Drahtziehmaschinen und Nagelpressen betreut und ihre Wartung geplant. Mit ein paar technischen Änderungen haben wir die ungeplanten Stillstände um etwa 15 % gesenkt. Im Masterprojekt Nuevo 35 bin ich für die LabVIEW-Software eines Motorprüfstands verantwortlich. Im Februar 2026 hat unser Team beim MittelstandsMAKERTHON NRW mit einem Schnellwechselkonzept für chirurgische Roboterinstrumente den 3. Platz belegt.</span></p>
 </section>
 
 <section id="projects">
   <h2><span class="en">Engineering projects</span><span class="de">Ingenieurprojekte</span></h2>
-  <p class="sub"><span class="en">Click a project for details, figures and results.</span><span class="de">Für Details, Abbildungen und Ergebnisse auf ein Projekt klicken.</span></p>
   <div class="feat">
     <a href="projects/nuevo35/"><img src="nuevo35-solution.png" alt="Nuevo 35 LabVIEW"><span><b><span class="en">Test-bench automation – Nuevo 35</span><span class="de">Prüfstandsautomatisierung – Nuevo 35</span></b><small><span class="en">Master project · NI LabVIEW</span><span class="de">Masterprojekt · NI LabVIEW</span></small></span><span class="go"><span class="en">Full page →</span><span class="de">Ganze Seite →</span></span></a>
     <a href="projects/laser-3d-printer/"><img src="project3-finished-printed-parts.jpg" alt="3D printer with laser engraver"><span><b><span class="en">3D printer with laser engraver</span><span class="de">3D-Drucker mit Lasergravur</span></b><small><span class="en">Bachelor thesis · grade: excellent</span><span class="de">Bachelorarbeit · Note: ausgezeichnet</span></small></span><span class="go"><span class="en">Full page →</span><span class="de">Ganze Seite →</span></span></a>
@@ -251,7 +274,6 @@ gtag('js',new Date());gtag('config','G-WM2GZEQRBH',{anonymize_ip:true});
 
 <section id="experience">
   <h2><span class="en">Experience &amp; education</span><span class="de">Erfahrung &amp; Ausbildung</span></h2>
-  <p class="sub"><span class="en">Engineering roles and studies.</span><span class="de">Ingenieurtätigkeiten und Studium.</span></p>
   <div class="tl">
     <div class="job"><h3><span class="en">Master's in Mechanical Engineering – Product Development &amp; Simulation</span><span class="de">Masterstudium Maschinenbau – Produktentwicklung &amp; Simulation</span></h3><div class="meta">FH Dortmund · 04/2025 – <span class="en">present</span><span class="de">heute</span></div>
       <ul><li><span class="en">Master's project Nuevo 35: responsible for the NI LabVIEW software of the test bench</span><span class="de">Masterprojekt Nuevo 35: verantwortlich für die NI-LabVIEW-Software des Prüfstands</span></li><li><span class="en">Lab: commissioning and parameterisation of a PMSM with Hybrid-Kit and One Eye</span><span class="de">Labor: Inbetriebnahme und Parametrierung einer PMSM mit Hybrid-Kit und One Eye</span></li></ul></div>
@@ -266,7 +288,6 @@ gtag('js',new Date());gtag('config','G-WM2GZEQRBH',{anonymize_ip:true});
 
 <section id="skills">
   <h2><span class="en">Skills</span><span class="de">Kenntnisse</span></h2>
-  <p class="sub"><span class="en">Tools I have used in projects and at work.</span><span class="de">Werkzeuge aus Projekten und Berufspraxis.</span></p>
   <div class="skills">
     <div class="sk"><h3>CAD &amp; <span class="en">design</span><span class="de">Konstruktion</span></h3><div class="tags"><span class="tag">SolidWorks</span><span class="tag">Fusion 360</span><span class="tag">Siemens NX</span><span class="tag">CATIA V5</span><span class="tag">AutoCAD</span><span class="tag"><span class="en">Technical drawings</span><span class="de">Technische Zeichnungen</span></span><span class="tag"><span class="en">Sheet metal</span><span class="de">Blechkonstruktion</span></span></div></div>
     <div class="sk"><h3>CAM &amp; <span class="en">manufacturing</span><span class="de">Fertigung</span></h3><div class="tags"><span class="tag">SolidCAM</span><span class="tag">SolidWorks CAM</span><span class="tag"><span class="en">CNC turning &amp; milling</span><span class="de">CNC-Drehen &amp; -Fräsen</span></span><span class="tag"><span class="en">3D printing (FDM)</span><span class="de">3D-Druck (FDM)</span></span><span class="tag"><span class="en">Maintenance</span><span class="de">Instandhaltung</span></span><span class="tag">SAP S/4HANA (PP/MRP, PP/DS)</span></div></div>
@@ -277,7 +298,6 @@ gtag('js',new Date());gtag('config','G-WM2GZEQRBH',{anonymize_ip:true});
 
 <section id="certificates">
   <h2><span class="en">Certificates &amp; courses</span><span class="de">Zertifikate &amp; Kurse</span></h2>
-  <p class="sub"><span class="en">Awards, completed courses and current training.</span><span class="de">Auszeichnungen, abgeschlossene Kurse und laufende Weiterbildung.</span></p>
   <div class="aw" style="margin-top:18px">
     <div class="fact"><b>MittelstandsMAKERTHON NRW – <span class="en">3rd place</span><span class="de">3. Platz</span></b><span><span class="en">Team, surgical robotics concept · In|Die RegionWestfalen · 02/2026 · </span><span class="de">Team, Konzept Chirurgierobotik · In|Die RegionWestfalen · 02/2026 · </span><a href="#projects" data-open="p-gripper"><span class="en">View project</span><span class="de">Projekt ansehen</span></a></span></div>
     <div class="fact"><b>SAP S/4HANA: Exploring Business Processes in Production Planning (S42010)</b><span>SAP Learning · 11/2026 · <span class="en">completed</span><span class="de">abgeschlossen</span> · <a href="https://learning.sap.com/courses/exploring-business-processes-in-sap-s-4hana-production-planning" target="_blank" rel="noopener"><span class="en">Course</span><span class="de">Kurs</span></a></span></div>
@@ -289,19 +309,10 @@ gtag('js',new Date());gtag('config','G-WM2GZEQRBH',{anonymize_ip:true});
   </div>
 </section>
 
-<section id="awards">
-  <h2><span class="en">Awards &amp; languages</span><span class="de">Auszeichnungen &amp; Sprachen</span></h2>
-  <div class="aw" style="margin-top:18px">
-    <div class="fact"><b>🥉 MittelstandsMAKERTHON NRW</b><span><span class="en">3rd place 2026: quick-change concept for robotic surgical instruments (team)</span><span class="de">3. Platz 2026: Schnellwechselkonzept für chirurgische Roboterinstrumente (Team)</span></span></div>
-    <div class="fact"><b><span class="en">German C1</span><span class="de">Deutsch C1</span></b><span>telc Deutsch C1 Hochschule</span></div>
-    <div class="fact"><b><span class="en">English C1</span><span class="de">Englisch C1</span></b><span>IELTS Academic</span></div>
-  </div>
-</section>
-
 <section id="contact">
   <div class="contact">
-    <h2><span class="en">Let's talk</span><span class="de">Kontakt aufnehmen</span></h2>
-    <p><span class="en">Available now for working-student positions in NRW and full-time engineering roles across Germany. CV and certificates on request.</span><span class="de">Ab sofort verfügbar für Werkstudentenstellen in NRW und Festanstellungen als Ingenieur deutschlandweit. Lebenslauf und Zeugnisse auf Anfrage.</span></p>
+    <h2><span class="en">Get in touch</span><span class="de">Kontakt</span></h2>
+    <p><span class="en">I am looking for a working-student position in NRW or an entry-level engineering job anywhere in Germany, and I can start now. If something fits, I would be glad to hear from you. I can send my CV and certificates.</span><span class="de">Ich suche eine Werkstudentenstelle in NRW oder einen Berufseinstieg als Ingenieur in ganz Deutschland und kann sofort anfangen. Wenn etwas passt, freue ich mich über eine Nachricht. Lebenslauf und Zeugnisse schicke ich gern zu.</span></p>
     <div class="btns" style="justify-content:center">
       <a class="btn" href="mailto:assemamer13@gmail.com">assemamer13@gmail.com</a>
       <a class="btn" href="https://www.linkedin.com/in/assem-ryan-014516189/" target="_blank" rel="noopener">LinkedIn</a>
@@ -478,19 +489,6 @@ d.addEventListener('keydown',function(e){if(!lb.classList.contains('open'))retur
 
 <script>
 document.addEventListener("click",function(e){var b=e.target.closest(".ptabs button");if(!b)return;var box=b.closest(".db");box.querySelectorAll(".ptabs button").forEach(function(x){x.setAttribute("aria-selected",x===b)});box.querySelectorAll(".ppanel").forEach(function(p){p.hidden=p.id!==b.dataset.tab});box.scrollTop=0;});
-</script>
-<script>
-(function(){var d=new Date(),y=d.getFullYear(),m=d.getMonth()+1,day=d.getDate(),t=d.getTime();
-function easter(Y){var a=Y%19,b=Math.floor(Y/100),c=Y%100,dd=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-dd-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,mm=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*mm+114)/31),da=((h+l-7*mm+114)%31)+1;return new Date(Y,mo-1,da)}
-var msg=null,E=easter(y),day0=new Date(y,m-1,day).getTime(),es=E.getTime(),D=864e5;
-if(m===12&&day<=26)msg=['🎄 Merry Christmas and happy holidays – thank you for visiting!','🎄 Frohe Weihnachten und schöne Feiertage – danke für Ihren Besuch!'];
-else if((m===12&&day>=27)||(m===1&&day<=6))msg=['✨ Happy New Year '+(m===12?y+1:y)+'!','✨ Frohes neues Jahr '+(m===12?y+1:y)+'!'];
-else if(day0>=es-2*D&&day0<=es+D)msg=['🐣 Happy Easter!','🐣 Frohe Ostern!'];
-if(!msg)return;try{if(sessionStorage.getItem('seasonClosed')===msg[0])return}catch(e){}
-var b=document.createElement('div');b.id='season';b.setAttribute('role','note');
-b.innerHTML='<span class="en">'+msg[0]+'</span><span class="de">'+msg[1]+'</span><button aria-label="Close">×</button>';
-document.body.insertBefore(b,document.body.firstChild);
-b.querySelector('button').onclick=function(){b.remove();try{sessionStorage.setItem('seasonClosed',msg[0])}catch(e){}};})();
 </script>
 </body>
 </html>
