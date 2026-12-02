@@ -8,7 +8,7 @@
 <meta name="keywords" content="Prüfstandsautomatisierung, Prüfstand, LabVIEW, NI LabVIEW, Formula Node, Rampenfunktion, Sicherheitslogik, Antriebstechnik, Motorsteuerung, Fahrzeugelektronik, Masterprojekt, FH Dortmund, Maschinenbau">
 <meta property="og:title" content="Test-bench automation Nuevo 35 – Assem Ryan">
 <meta property="og:image" content="https://assemryan.github.io/nuevo35-solution.png">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f4c81'/><text x='32' y='42' font-size='28' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>AR</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%239c4a1a'/><text x='32' y='42' font-size='28' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>AR</text></svg>">
 <style>
 :root{--bg:#f6f8fb;--card:#fff;--ink:#0f172a;--muted:#5b6578;--line:#e3e8ef;--brand:#0f4c81;--brand2:#1d7ac8;--chip:#eaf2fb;--shadow:0 6px 24px rgba(15,23,42,.07);--accent:#ff7a1a;--grid:rgba(15,76,129,.05)}
 @media (prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#121a2b;--ink:#e6ebf3;--muted:#9aa6ba;--line:#22304a;--brand:#6fb3ff;--brand2:#8cc4ff;--chip:#17263f;--shadow:none;--grid:rgba(111,179,255,.06)}}
@@ -68,6 +68,41 @@ footer{color:var(--muted);font-size:.85rem;padding:30px 0 40px;text-align:center
 .wide figcaption{font-size:.82rem;color:#5b6578;padding:6px 10px;background:#fafbfd}
 .formula{font-family:ui-monospace,Consolas,"Courier New",monospace;font-size:.88rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--ink);overflow-x:auto;white-space:pre;line-height:1.55}
 video{width:100%;border-radius:10px;border:1px solid var(--line);background:#000;margin-top:12px}
+/* human layer */
+:root{--bg:#faf7f2;--card:#fffdfa;--ink:#201c18;--muted:#6a6157;--line:#e6dfd4;--brand:#9c4a1a;--brand2:#b5622c;--chip:#f1e9dd;--shadow:none;--accent:#9c4a1a;--grid:transparent}
+@media (prefers-color-scheme:dark){:root{--bg:#171410;--card:#1f1b16;--ink:#ece6dc;--muted:#a79d90;--line:#332d25;--brand:#e0a070;--brand2:#e8b088;--chip:#2a241d;--accent:#e0a070}}
+body.light{--bg:#faf7f2;--card:#fffdfa;--ink:#201c18;--muted:#6a6157;--line:#e6dfd4;--brand:#9c4a1a;--brand2:#b5622c;--chip:#f1e9dd;--shadow:none;--accent:#9c4a1a;--grid:transparent}
+body.dark{--bg:#171410;--card:#1f1b16;--ink:#ece6dc;--muted:#a79d90;--line:#332d25;--brand:#e0a070;--brand2:#e8b088;--chip:#2a241d;--shadow:none;--accent:#e0a070;--grid:transparent}
+body{background-image:none!important}
+h1,h2,h3,.card h3,.dh h3,.job h3,.sk h3{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;font-weight:600}
+h1{font-size:clamp(2rem,4.6vw,2.9rem);letter-spacing:-.01em}
+.gears,.type,#prog,#season{display:none!important}
+nav a.l.on{box-shadow:none;color:var(--ink);text-decoration:underline;text-underline-offset:7px}
+.kicker{text-transform:none;letter-spacing:0;font-weight:500;color:var(--muted);font-size:1rem}
+.lead{max-width:56ch;line-height:1.65}
+.about-p{max-width:62ch;color:var(--muted);margin:0}
+.chips{gap:4px 0;margin:14px 0}.chip{background:none;border-radius:0;padding:0;color:var(--muted);font-size:.95rem}.chip+.chip::before{content:"\00b7";margin:0 12px}
+.btn{border-radius:6px;font-weight:600}
+.photo{border-radius:6px;box-shadow:none}
+.fact{background:none;border:0;border-left:2px solid var(--line);border-radius:0;padding:2px 14px}
+.sk{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0 6px}
+.feat{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 20px}
+.feat::before{content:"Start here:";color:var(--muted)}
+.feat a{border:0;background:none;box-shadow:none;padding:0;border-radius:0;display:inline;text-decoration:underline;text-underline-offset:4px;transform:none!important}
+.feat img,.feat small,.feat .go{display:none}.feat b{display:inline;font-size:1rem;font-weight:600}
+.card{background:none;border:0;border-radius:0;box-shadow:none;overflow:visible}
+.card .img{border:1px solid var(--line);border-radius:4px}
+.card .body{padding:12px 0 6px}
+.card:hover h3{text-decoration:underline;text-underline-offset:4px}
+.card .pp{display:none}
+.tags{gap:0}.tag{background:none;border-radius:0;padding:0;color:var(--muted)}.tag+.tag::before{content:"\00b7";margin:0 .55em}
+.grid>.card:first-child{grid-column:span 2}.grid>.card:first-child .img{aspect-ratio:2/1}
+@media(max-width:960px){.grid>.card:first-child{grid-column:auto}}
+.contact{background:none;color:var(--ink);border:0;border-top:1px solid var(--line);border-radius:0;text-align:left;padding:28px 0}
+.contact h2{color:var(--ink)}.contact p{opacity:1;max-width:60ch}.contact .btn{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.contact .btns{justify-content:flex-start!important}
+dialog{border-radius:8px}
+a.pbtn{border-radius:6px}
 </style>
 </head>
 <body>

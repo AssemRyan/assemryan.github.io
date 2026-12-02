@@ -2,13 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HVAC Design of an Apartment – Heating &amp; Cooling Loads – Assem Ryan</title>
 <meta name="description" content="AutoCAD HVAC project: cooling and heating load calculation, duct sizing and A1 shop drawing for an apartment in El Mahalla El Kubra. Heizlast, Kühllast, Kanalberechnung, TGA.">
 <meta name="keywords" content="TGA, Heizlast, Kühllast, Lüftungsplanung, Klimatisierung, Kanalberechnung, AutoCAD, Werkstattzeichnung, HVAC, MEP, Maschinenbau">
 <meta property="og:title" content="HVAC design of an apartment – Assem Ryan">
 <meta property="og:image" content="https://assemryan.github.io/projects/hvac-apartment/figures/cover.png">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f4c81'/><text x='32' y='42' font-size='28' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>AR</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%239c4a1a'/><text x='32' y='42' font-size='28' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>AR</text></svg>">
 <style>
 :root{--bg:#f6f8fb;--card:#fff;--ink:#0f172a;--muted:#5b6578;--line:#e3e8ef;--brand:#0f4c81;--brand2:#1d7ac8;--chip:#eaf2fb;--shadow:0 6px 24px rgba(15,23,42,.07);--accent:#ff7a1a;--grid:rgba(15,76,129,.05)}
 @media (prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#121a2b;--ink:#e6ebf3;--muted:#9aa6ba;--line:#22304a;--brand:#6fb3ff;--brand2:#8cc4ff;--chip:#17263f;--shadow:none;--grid:rgba(111,179,255,.06)}}
@@ -68,6 +69,41 @@ footer{color:var(--muted);font-size:.85rem;padding:30px 0 40px;text-align:center
 .wide figcaption{font-size:.82rem;color:#5b6578;padding:6px 10px;background:#fafbfd}
 .formula{font-family:ui-monospace,Consolas,"Courier New",monospace;font-size:.88rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--ink);overflow-x:auto;white-space:pre;line-height:1.55}
 video{width:100%;border-radius:10px;border:1px solid var(--line);background:#000;margin-top:12px}
+/* human layer */
+:root{--bg:#faf7f2;--card:#fffdfa;--ink:#201c18;--muted:#6a6157;--line:#e6dfd4;--brand:#9c4a1a;--brand2:#b5622c;--chip:#f1e9dd;--shadow:none;--accent:#9c4a1a;--grid:transparent}
+@media (prefers-color-scheme:dark){:root{--bg:#171410;--card:#1f1b16;--ink:#ece6dc;--muted:#a79d90;--line:#332d25;--brand:#e0a070;--brand2:#e8b088;--chip:#2a241d;--accent:#e0a070}}
+body.light{--bg:#faf7f2;--card:#fffdfa;--ink:#201c18;--muted:#6a6157;--line:#e6dfd4;--brand:#9c4a1a;--brand2:#b5622c;--chip:#f1e9dd;--shadow:none;--accent:#9c4a1a;--grid:transparent}
+body.dark{--bg:#171410;--card:#1f1b16;--ink:#ece6dc;--muted:#a79d90;--line:#332d25;--brand:#e0a070;--brand2:#e8b088;--chip:#2a241d;--shadow:none;--accent:#e0a070;--grid:transparent}
+body{background-image:none!important}
+h1,h2,h3,.card h3,.dh h3,.job h3,.sk h3{font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;font-weight:600}
+h1{font-size:clamp(2rem,4.6vw,2.9rem);letter-spacing:-.01em}
+.gears,.type,#prog,#season{display:none!important}
+nav a.l.on{box-shadow:none;color:var(--ink);text-decoration:underline;text-underline-offset:7px}
+.kicker{text-transform:none;letter-spacing:0;font-weight:500;color:var(--muted);font-size:1rem}
+.lead{max-width:56ch;line-height:1.65}
+.about-p{max-width:62ch;color:var(--muted);margin:0}
+.chips{gap:4px 0;margin:14px 0}.chip{background:none;border-radius:0;padding:0;color:var(--muted);font-size:.95rem}.chip+.chip::before{content:"\00b7";margin:0 12px}
+.btn{border-radius:6px;font-weight:600}
+.photo{border-radius:6px;box-shadow:none}
+.fact{background:none;border:0;border-left:2px solid var(--line);border-radius:0;padding:2px 14px}
+.sk{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0 6px}
+.feat{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 20px}
+.feat::before{content:"Start here:";color:var(--muted)}
+.feat a{border:0;background:none;box-shadow:none;padding:0;border-radius:0;display:inline;text-decoration:underline;text-underline-offset:4px;transform:none!important}
+.feat img,.feat small,.feat .go{display:none}.feat b{display:inline;font-size:1rem;font-weight:600}
+.card{background:none;border:0;border-radius:0;box-shadow:none;overflow:visible}
+.card .img{border:1px solid var(--line);border-radius:4px}
+.card .body{padding:12px 0 6px}
+.card:hover h3{text-decoration:underline;text-underline-offset:4px}
+.card .pp{display:none}
+.tags{gap:0}.tag{background:none;border-radius:0;padding:0;color:var(--muted)}.tag+.tag::before{content:"\00b7";margin:0 .55em}
+.grid>.card:first-child{grid-column:span 2}.grid>.card:first-child .img{aspect-ratio:2/1}
+@media(max-width:960px){.grid>.card:first-child{grid-column:auto}}
+.contact{background:none;color:var(--ink);border:0;border-top:1px solid var(--line);border-radius:0;text-align:left;padding:28px 0}
+.contact h2{color:var(--ink)}.contact p{opacity:1;max-width:60ch}.contact .btn{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.contact .btns{justify-content:flex-start!important}
+dialog{border-radius:8px}
+a.pbtn{border-radius:6px}
 </style>
 </head>
 <body>
@@ -80,7 +116,7 @@ video{width:100%;border-radius:10px;border:1px solid var(--line);background:#000
 <main class="wrap">
 <div class="kicker"><span class="en">Personal project · AutoCAD · HVAC / building services</span><span class="de">Eigenes Projekt · AutoCAD · HVAC / Gebäudetechnik</span></div>
 <h1><span class="en">Heating &amp; cooling load calculation and duct layout</span><span class="de">Heiz- und Kühllastberechnung mit Kanalplanung</span></h1>
-<p class="lead"><span class="en">HVAC design of my own apartment (5th floor, El Mahalla El Kubra, Egypt): drawn in AutoCAD, loads calculated room by room, ducts sized and everything put on an A1 shop drawing with schedules and title block.</span><span class="de">HVAC-Planung meiner eigenen Wohnung (5. Stock, El Mahalla El Kubra, Ägypten): in AutoCAD gezeichnet, Lasten raumweise berechnet, Kanäle dimensioniert und alles auf einer A1-Werkstattzeichnung mit Tabellen und Schriftfeld dargestellt.</span></p>
+<p class="lead"><span class="en">I wanted to practise HVAC design on something real, so I used my own flat (5th floor, El Mahalla El Kubra, Egypt). I drew it in AutoCAD, worked out the cooling and heating loads room by room, sized the ducts and put everything on an A1 shop drawing.</span><span class="de">Ich wollte HVAC-Planung an etwas Echtem üben und habe dafür meine eigene Wohnung genommen (5. Stock, El Mahalla El Kubra, Ägypten). Ich habe sie in AutoCAD gezeichnet, Kühl- und Heizlast raumweise berechnet, die Kanäle dimensioniert und alles auf einer A1-Werkstattzeichnung dargestellt.</span></p>
 <div class="chips"><span class="chip">AutoCAD 2027</span><span class="chip"><span class="en">Cooling load</span><span class="de">Kühllast</span></span><span class="chip"><span class="en">Heating load</span><span class="de">Heizlast</span></span><span class="chip"><span class="en">Duct sizing</span><span class="de">Kanalberechnung</span></span><span class="chip"><span class="en">Shop drawing</span><span class="de">Werkstattzeichnung</span></span></div>
 
 <div class="facts">
@@ -128,6 +164,25 @@ video{width:100%;border-radius:10px;border:1px solid var(--line);background:#000
   <h2><span class="en">Plumbing and kitchen exhaust</span><span class="de">Sanitär und Küchenabluft</span></h2>
   <p><span class="en">A second sheet (P-01) lays out the water supply and drainage: wet rooms grouped around the shaft in the light well, one electric water heater feeding bathroom and kitchen, fixture-unit sizing for the pipes. The open kitchen has a hood above the cooker with a d200 exhaust duct into the light well. Fresh air for the unit is taken on the opposite facade, far from the exhaust.</span><span class="de">Ein zweites Blatt (P-01) zeigt Trinkwasser und Entwässerung: Nassräume um den Schacht im Lichthof gruppiert, ein elektrischer Warmwasserbereiter für Bad und Küche, Rohrdimensionierung nach Belastungswerten. Die offene Küche hat eine Haube über dem Herd mit d200-Abluftkanal in den Lichthof. Die Außenluft für das Gerät wird an der gegenüberliegenden Fassade angesaugt, weit weg von der Abluft.</span></p>
   <figure class="wide"><img src="figures/plumbing_sheet.png" alt="Plumbing sheet P-01: water supply, drainage and fixture schedule"><figcaption><span class="en">Sheet P-01: water supply (blue), hot water (red), drainage (brown), fixture and pipe schedules</span><span class="de">Blatt P-01: Kaltwasser (blau), Warmwasser (rot), Entwässerung (braun), Armaturen- und Rohrtabellen</span></figcaption></figure>
+</section>
+
+<section>
+  <h2><span class="en">What is known and what is assumed</span><span class="de">Was bekannt ist und was angenommen wurde</span></h2>
+  <div class="two">
+    <div class="box"><h3><span class="en">Known (from the flat)</span><span class="de">Bekannt (aus der Wohnung)</span></h3><ul>
+      <li><span class="en">70 m² net, 90 m² gross; 5th of 14 floors; ceiling height 3.0 m</span><span class="de">70 m² netto, 90 m² brutto; 5. von 14 Stockwerken; Raumhöhe 3,0 m</span></li>
+      <li><span class="en">Plan top faces south-east; location El Mahalla El Kubra</span><span class="de">Planoberseite nach Südost; Standort El Mahalla El Kubra</span></li>
+      <li><span class="en">Room layout, open kitchen, balcony, light well</span><span class="de">Raumaufteilung, offene Küche, Balkon, Lichthof</span></li>
+      <li><span class="en">Some shade from taller neighbouring buildings (seen in a video of the balcony)</span><span class="de">Etwas Schatten durch höhere Nachbargebäude (auf einem Video vom Balkon zu sehen)</span></li>
+    </ul></div>
+    <div class="box"><h3><span class="en">Assumed (to be replaced by measurements)</span><span class="de">Angenommen (durch Messwerte zu ersetzen)</span></h3><ul>
+      <li><span class="en">Window sizes and positions</span><span class="de">Fenstergrößen und -positionen</span></li>
+      <li><span class="en">Wall construction and U-values</span><span class="de">Wandaufbau und U-Werte</span></li>
+      <li><span class="en">Outdoor design temperatures (38 °C summer, 5 °C winter)</span><span class="de">Auslegungstemperaturen außen (38 °C Sommer, 5 °C Winter)</span></li>
+      <li><span class="en">Internal gains (people, lights, equipment), shading factor</span><span class="de">Innere Lasten (Personen, Licht, Geräte), Verschattungsfaktor</span></li>
+      <li><span class="en">Position of cooker, condenser and pipe routes</span><span class="de">Position von Herd, Außengerät und Leitungswegen</span></li>
+    </ul></div>
+  </div>
 </section>
 
 <section>
